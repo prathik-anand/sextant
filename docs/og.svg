@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <radialGradient id="paper" cx="50%" cy="-15%" r="70%">
+      <stop offset="0%" stop-color="#ECE3CC"/>
+      <stop offset="65%" stop-color="#F5EFDF"/>
+      <stop offset="100%" stop-color="#F5EFDF"/>
+    </radialGradient>
+  </defs>
+
+  <!-- paper -->
+  <rect width="1200" height="630" fill="url(#paper)"/>
+
+  <!-- thin top + bottom rules -->
+  <line x1="64" y1="56" x2="1136" y2="56" stroke="#B8AB8A" stroke-width="1"/>
+  <line x1="64" y1="574" x2="1136" y2="574" stroke="#D7CCB0" stroke-width="1"/>
+
+  <!-- header line: provider strip echo -->
+  <text x="64" y="40" font-family="'IBM Plex Mono', monospace" font-size="14" fill="#44546B" letter-spacing="1">
+    web data agent · bright data × lablab · may 2026
+  </text>
+
+  <!-- glyph -->
+  <text x="64" y="240" font-family="'EB Garamond', 'Garamond', serif" font-size="180" fill="#B85C36" font-weight="600">⌖</text>
+
+  <!-- wordmark -->
+  <text x="200" y="240" font-family="'EB Garamond', 'Garamond', serif" font-size="156" fill="#1A2738" font-weight="600" letter-spacing="-1">Sextant</text>
+
+  <!-- tagline -->
+  <text x="64" y="320" font-family="'EB Garamond', 'Garamond', serif" font-style="italic" font-size="38" fill="#44546B">treat any website as a table</text>
+
+  <!-- divider -->
+  <line x1="64" y1="360" x2="320" y2="360" stroke="#B8AB8A" stroke-width="1"/>
+
+  <!-- drifted-cell illustration -->
+  <text x="64" y="430" font-family="'IBM Plex Mono', monospace" font-size="22" fill="#44546B">hourly_usd</text>
+  <text x="64" y="478" font-family="'IBM Plex Mono', monospace" font-size="46" fill="#8B97A6" text-decoration="line-through">$1.10</text>
+  <text x="220" y="478" font-family="'IBM Plex Mono', monospace" font-size="46" fill="#B85C36" font-weight="600">→ $1.18</text>
+
+  <!-- receipt chip indicator -->
+  <rect x="430" y="442" width="36" height="22" rx="11" fill="none" stroke="#B85C36" stroke-width="1"/>
+  <text x="442" y="459" font-family="'IBM Plex Mono', monospace" font-size="14" fill="#B85C36" font-weight="600">⌖</text>
+  <text x="478" y="458" font-family="'IBM Plex Mono', monospace" font-size="13" fill="#44546B">drift detected · re-fetched 14:35Z</text>
+
+  <!-- small descriptive line near right edge -->
+  <text x="64" y="540" font-family="'EB Garamond', 'Garamond', serif" font-style="italic" font-size="22" fill="#44546B">
+    every cell carries a receipt that re-derives — and catches the live web drifting.
+  </text>
+
+  <!-- footer line -->
+  <text x="64" y="600" font-family="'IBM Plex Mono', monospace" font-size="12" fill="#8B97A6" letter-spacing="0.8">
+    github.com/prathik-anand/sextant · ⌖
+  </text>
+</svg>

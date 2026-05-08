@@ -1,0 +1,65 @@
+{
+  "id": "q4_funding",
+  "label": "Recent funding rounds (last 30 days) for active YC W26 companies, with round size and lead investor.",
+  "discover": {
+    "urls": [
+      "https://www.crunchbase.com/discover/funding-rounds/yc-w26"
+    ],
+    "notes": {
+      "https://www.crunchbase.com/discover/funding-rounds/yc-w26": "Crunchbase filtered listing. Discovered from 'YC W26 funding rounds' keyword expansion."
+    }
+  },
+  "access_pages": [
+    {
+      "url": "https://www.crunchbase.com/discover/funding-rounds/yc-w26",
+      "rendered_with": "headless",
+      "html_excerpt": "<h1>YC W26 — recent funding rounds (30d)</h1><tr><td>Aequora</td><td>Seed</td><td>$3.2M</td><td>Conviction</td><td>2026-05-01</td></tr><tr><td>FoldEdge</td><td>Seed</td><td>$2.0M</td><td>Pebblebed</td><td>2026-04-22</td></tr><tr><td>NimbusQL</td><td>Pre-Seed</td><td>$1.4M</td><td>Liquid 2</td><td>2026-04-29</td></tr>",
+      "notes": ["JS-driven Crunchbase listing; rendered via headless browser."]
+    }
+  ],
+  "interact_pages": [],
+  "rows": [
+    {
+      "company": "Aequora",
+      "round_type": "Seed",
+      "amount_usd": 3200000,
+      "lead_investor": "Conviction",
+      "announced_at": "2026-05-01",
+      "__quoted_spans__": {
+        "company": "Aequora",
+        "round_type": "Seed",
+        "amount_usd": "$3.2M",
+        "lead_investor": "Conviction",
+        "announced_at": "2026-05-01"
+      }
+    },
+    {
+      "company": "FoldEdge",
+      "round_type": "Seed",
+      "amount_usd": 2000000,
+      "lead_investor": "Pebblebed",
+      "announced_at": "2026-04-22",
+      "__quoted_spans__": {
+        "company": "FoldEdge",
+        "round_type": "Seed",
+        "amount_usd": "$2.0M",
+        "lead_investor": "Pebblebed",
+        "announced_at": "2026-04-22"
+      }
+    },
+    {
+      "company": "NimbusQL",
+      "round_type": "Pre-Seed",
+      "amount_usd": 1400000,
+      "lead_investor": "Liquid 2",
+      "announced_at": "2026-04-29",
+      "__quoted_spans__": {
+        "company": "NimbusQL",
+        "round_type": "Pre-Seed",
+        "amount_usd": "$1.4M",
+        "lead_investor": "Liquid 2",
+        "announced_at": "2026-04-29"
+      }
+    }
+  ]
+}

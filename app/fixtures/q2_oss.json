@@ -1,0 +1,147 @@
+{
+  "id": "q2_oss",
+  "label": "Top GitHub repos trending today, with last commit message and maintainer's most recent blog post.",
+  "discover": {
+    "urls": [
+      "https://github.com/trending"
+    ],
+    "notes": {
+      "https://github.com/trending": "Canonical GitHub trending feed for today."
+    }
+  },
+  "access_pages": [
+    {
+      "url": "https://github.com/trending",
+      "rendered_with": "static",
+      "html_excerpt": "<h1>Trending today</h1><a href='/anikarao/folded'>folded</a><a href='/joonpark-dev/litequery'>litequery</a><a href='/karen-d/sieve'>sieve</a><a href='/maelstrom/orcasort'>orcasort</a><a href='/zara-w/qrnow'>qrnow'</a>"
+    },
+    {
+      "url": "https://github.com/anikarao/folded/commits",
+      "rendered_with": "static",
+      "html_excerpt": "<h2>folded</h2><span class='star-count'>4,213</span><div class='commit-message'>Refactor codec into a streaming buffer for 2x throughput on large inputs.</div>"
+    },
+    {
+      "url": "https://github.com/joonpark-dev/litequery/commits",
+      "rendered_with": "static",
+      "html_excerpt": "<h2>litequery</h2><span class='star-count'>1,802</span><div class='commit-message'>Add WAL-based concurrency stress test; fix nested-tx rollback regression.</div>"
+    },
+    {
+      "url": "https://github.com/karen-d/sieve/commits",
+      "rendered_with": "static",
+      "html_excerpt": "<h2>sieve</h2><span class='star-count'>2,991</span><div class='commit-message'>Drop py3.8 support; rewrite scheduler with structured concurrency primitives.</div>"
+    },
+    {
+      "url": "https://github.com/maelstrom/orcasort/commits",
+      "rendered_with": "static",
+      "html_excerpt": "<h2>orcasort</h2><span class='star-count'>1,118</span><div class='commit-message'>Cache eviction policy: switch from LRU to clock-pro for hot-key workloads.</div>"
+    }
+  ],
+  "interact_pages": [
+    {
+      "url": "https://github.com/anikarao",
+      "rendered_with": "static",
+      "html_excerpt": "<title>anikarao</title><a class='Link--primary' href='https://anikarao.dev'>anikarao.dev</a>"
+    },
+    {
+      "url": "https://anikarao.dev",
+      "rendered_with": "static",
+      "html_excerpt": "<title>Anika Rao</title><a href='/posts/why-flat-buffers-finally'>Why flat buffers finally clicked for me</a><time>2026-05-04</time>"
+    },
+    {
+      "url": "https://github.com/joonpark-dev",
+      "rendered_with": "static",
+      "html_excerpt": "<title>joonpark-dev</title><a class='Link--primary' href='https://joon.tools/blog'>joon.tools/blog</a>"
+    },
+    {
+      "url": "https://joon.tools/blog",
+      "rendered_with": "static",
+      "html_excerpt": "<title>joon.tools — blog</title><a href='/blog/sqlite-wal-corner-cases'>SQLite WAL corner cases nobody warned me about</a><time>2026-04-28</time>"
+    },
+    {
+      "url": "https://github.com/karen-d",
+      "rendered_with": "static",
+      "html_excerpt": "<title>karen-d</title><a class='Link--primary' href='https://karenduffy.io'>karenduffy.io</a>"
+    },
+    {
+      "url": "https://karenduffy.io",
+      "rendered_with": "static",
+      "html_excerpt": "<title>Karen Duffy</title><a href='/structured-concurrency-postmortem/'>A structured-concurrency postmortem</a><time>2026-05-01</time>"
+    },
+    {
+      "url": "https://github.com/maelstrom",
+      "rendered_with": "static",
+      "html_excerpt": "<title>maelstrom</title><a class='Link--primary' href='https://maelstrom.engineering'>maelstrom.engineering</a>"
+    },
+    {
+      "url": "https://maelstrom.engineering",
+      "rendered_with": "static",
+      "html_excerpt": "<title>Maelstrom Engineering</title><a href='/notes/clockpro-eviction'>Clock-Pro is an underrated cache eviction policy</a><time>2026-05-06</time>"
+    }
+  ],
+  "rows": [
+    {
+      "repo": "anikarao/folded",
+      "stars": 4213,
+      "last_commit_msg": "Refactor codec into a streaming buffer for 2x throughput on large inputs.",
+      "maintainer": "anikarao",
+      "blog_post_title": "Why flat buffers finally clicked for me",
+      "blog_post_url": "https://anikarao.dev/posts/why-flat-buffers-finally",
+      "__quoted_spans__": {
+        "repo": "/anikarao/folded",
+        "stars": "4,213",
+        "last_commit_msg": "Refactor codec into a streaming buffer for 2x throughput on large inputs.",
+        "maintainer": "anikarao",
+        "blog_post_title": "Why flat buffers finally clicked for me",
+        "blog_post_url": "https://anikarao.dev/posts/why-flat-buffers-finally"
+      }
+    },
+    {
+      "repo": "joonpark-dev/litequery",
+      "stars": 1802,
+      "last_commit_msg": "Add WAL-based concurrency stress test; fix nested-tx rollback regression.",
+      "maintainer": "joonpark-dev",
+      "blog_post_title": "SQLite WAL corner cases nobody warned me about",
+      "blog_post_url": "https://joon.tools/blog/sqlite-wal-corner-cases",
+      "__quoted_spans__": {
+        "repo": "/joonpark-dev/litequery",
+        "stars": "1,802",
+        "last_commit_msg": "Add WAL-based concurrency stress test; fix nested-tx rollback regression.",
+        "maintainer": "joonpark-dev",
+        "blog_post_title": "SQLite WAL corner cases nobody warned me about",
+        "blog_post_url": "/blog/sqlite-wal-corner-cases"
+      }
+    },
+    {
+      "repo": "karen-d/sieve",
+      "stars": 2991,
+      "last_commit_msg": "Drop py3.8 support; rewrite scheduler with structured concurrency primitives.",
+      "maintainer": "karen-d",
+      "blog_post_title": "A structured-concurrency postmortem",
+      "blog_post_url": "https://karenduffy.io/structured-concurrency-postmortem/",
+      "__quoted_spans__": {
+        "repo": "/karen-d/sieve",
+        "stars": "2,991",
+        "last_commit_msg": "Drop py3.8 support; rewrite scheduler with structured concurrency primitives.",
+        "maintainer": "karen-d",
+        "blog_post_title": "A structured-concurrency postmortem",
+        "blog_post_url": "/structured-concurrency-postmortem/"
+      }
+    },
+    {
+      "repo": "maelstrom/orcasort",
+      "stars": 1118,
+      "last_commit_msg": "Cache eviction policy: switch from LRU to clock-pro for hot-key workloads.",
+      "maintainer": "maelstrom",
+      "blog_post_title": "Clock-Pro is an underrated cache eviction policy",
+      "blog_post_url": "https://maelstrom.engineering/notes/clockpro-eviction",
+      "__quoted_spans__": {
+        "repo": "/maelstrom/orcasort",
+        "stars": "1,118",
+        "last_commit_msg": "Cache eviction policy: switch from LRU to clock-pro for hot-key workloads.",
+        "maintainer": "maelstrom",
+        "blog_post_title": "Clock-Pro is an underrated cache eviction policy",
+        "blog_post_url": "/notes/clockpro-eviction"
+      }
+    }
+  ]
+}

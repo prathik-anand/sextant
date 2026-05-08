@@ -1,0 +1,105 @@
+{
+  "id": "q3_pricing",
+  "label": "GPU cloud providers ranked by cheapest A100 hourly price (us-east, USD), verified < 1h ago.",
+  "discover": {
+    "urls": [
+      "https://www.runpod.io/pricing",
+      "https://lambdalabs.com/service/gpu-cloud",
+      "https://vast.ai/pricing",
+      "https://www.coreweave.com/pricing"
+    ],
+    "notes": {
+      "https://www.runpod.io/pricing": "Direct provider site (community + secure cloud).",
+      "https://lambdalabs.com/service/gpu-cloud": "Reserved + on-demand A100s.",
+      "https://vast.ai/pricing": "Marketplace pricing — variable, JS-driven dashboard.",
+      "https://www.coreweave.com/pricing": "Quoted retail pricing for A100 SXM."
+    }
+  },
+  "access_pages": [
+    {
+      "url": "https://www.runpod.io/pricing",
+      "rendered_with": "headless",
+      "html_excerpt": "<table class='gpu'><tr><td>A100 PCIe 80GB</td><td class='hourly'>$1.49/hr</td><td class='region'>us-east-1</td></tr></table>"
+    },
+    {
+      "url": "https://lambdalabs.com/service/gpu-cloud",
+      "rendered_with": "headless",
+      "html_excerpt": "<div class='sku'>A100 (40GB SXM)</div><div class='hourly-rate'>$1.10/hr</div><div class='region'>us-east</div>"
+    },
+    {
+      "url": "https://vast.ai/pricing",
+      "rendered_with": "headless",
+      "html_excerpt": "<span data-sku='a100'>A100 80GB SXM</span><span data-hourly>$0.99/hr</span><span data-region>us-east</span>"
+    },
+    {
+      "url": "https://www.coreweave.com/pricing",
+      "rendered_with": "static",
+      "html_excerpt": "<tr><th>A100 SXM 80GB</th><td>$2.21 / GPU-hour</td><td>us-east</td></tr>"
+    }
+  ],
+  "interact_pages": [
+    {
+      "url": "https://www.runpod.io/pricing#region=us-east&currency=USD",
+      "rendered_with": "headless",
+      "html_excerpt": "<note>Region filter set to us-east. Currency forced to USD.</note>"
+    }
+  ],
+  "rows": [
+    {
+      "provider": "vast.ai",
+      "sku": "A100 80GB SXM",
+      "hourly_usd": 0.99,
+      "region": "us-east",
+      "verified_at": "2026-05-08T20:14:11Z",
+      "__quoted_spans__": {
+        "provider": "vast.ai",
+        "sku": "A100 80GB SXM",
+        "hourly_usd": "$0.99/hr",
+        "region": "us-east",
+        "verified_at": "2026-05-08T20:14:11Z"
+      }
+    },
+    {
+      "provider": "lambdalabs",
+      "sku": "A100 40GB SXM",
+      "hourly_usd": 1.10,
+      "region": "us-east",
+      "verified_at": "2026-05-08T20:14:12Z",
+      "__quoted_spans__": {
+        "provider": "lambdalabs",
+        "sku": "A100 (40GB SXM)",
+        "hourly_usd": "$1.10/hr",
+        "region": "us-east",
+        "verified_at": "2026-05-08T20:14:12Z"
+      }
+    },
+    {
+      "provider": "runpod",
+      "sku": "A100 PCIe 80GB",
+      "hourly_usd": 1.49,
+      "region": "us-east-1",
+      "verified_at": "2026-05-08T20:14:14Z",
+      "__quoted_spans__": {
+        "provider": "runpod",
+        "sku": "A100 PCIe 80GB",
+        "hourly_usd": "$1.49/hr",
+        "region": "us-east-1",
+        "verified_at": "2026-05-08T20:14:14Z"
+      }
+    },
+    {
+      "provider": "coreweave",
+      "sku": "A100 SXM 80GB",
+      "hourly_usd": 2.21,
+      "region": "us-east",
+      "verified_at": "2026-05-08T20:14:16Z",
+      "__quoted_spans__": {
+        "provider": "coreweave",
+        "sku": "A100 SXM 80GB",
+        "hourly_usd": "$2.21 / GPU-hour",
+        "region": "us-east",
+        "verified_at": "2026-05-08T20:14:16Z"
+      }
+    }
+  ]
+}

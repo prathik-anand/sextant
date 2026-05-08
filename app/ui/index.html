@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sextant ⌖ — query the live web</title>
+<meta name="description" content="Treat any website as a table. Query the live web like a database. Every row carries a receipt that re-derives — and catches the live web drifting.">
+<meta property="og:title" content="Sextant ⌖ — treat any website as a table">
+<meta property="og:description" content="Web data agent for the Bright Data × lablab hackathon. Receipts re-derive against a moving web — drift detection is the product surface.">
+<meta property="og:image" content="/static/og-thumbnail">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="/static/og-thumbnail">
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header class="page-header">
+    <div class="brand">
+      <span class="glyph">⌖</span>
+      <span class="codename">Sextant</span>
+      <span class="tagline">— treat any website as a table</span>
+    </div>
+    <div class="provider-strip" id="providerStrip">
+      <span class="dot"></span>
+      <span id="providerInfo">connecting…</span>
+    </div>
+  </header>
+
+  <main>
+    <section class="query-card">
+      <label for="queryInput" class="card-label">Query</label>
+      <textarea id="queryInput" placeholder="Ask the live web a structured question. Try a demo below to see the receipt-grounded round-trip."></textarea>
+      <div class="query-actions">
+        <button class="primary" id="runBtn">▶ Run query</button>
+        <span class="demo-launchers">
+          <button class="demo" data-demo="1">Demo · Hiring sweep</button>
+          <button class="demo" data-demo="2">Demo · OSS triage</button>
+          <button class="demo" data-demo="3">Demo · GPU pricing</button>
+          <button class="demo" data-demo="4">Demo · YC W26 funding</button>
+          <button class="demo demo-drift" data-demo="5">Demo · Drift catch</button>
+        </span>
+      </div>
+    </section>
+
+    <section class="action-panel" id="actionPanel" aria-label="MCP action panel">
+      <div class="mcp-action" data-action="discover">
+        <div class="mcp-name">Discover</div>
+        <div class="mcp-status">idle</div>
+      </div>
+      <div class="mcp-action" data-action="access">
+        <div class="mcp-name">Access</div>
+        <div class="mcp-status">idle</div>
+      </div>
+      <div class="mcp-action" data-action="extract">
+        <div class="mcp-name">Extract</div>
+        <div class="mcp-status">idle</div>
+      </div>
+      <div class="mcp-action" data-action="interact">
+        <div class="mcp-name">Interact</div>
+        <div class="mcp-status">idle</div>
+      </div>
+    </section>
+
+    <section class="result-card hidden" id="resultCard">
+      <div class="result-meta">
+        <span class="meta-item"><strong id="rowsCount">0</strong> rows</span>
+        <span class="meta-item"><strong id="durationMs">—</strong> ms</span>
+        <span class="meta-item">via <strong id="providerName">—</strong></span>
+        <span class="meta-item" id="parseNote">—</span>
+      </div>
+
+      <div class="result-table-wrap">
+        <table class="result-table" id="resultTable">
+          <thead></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+
+      <div class="result-actions">
+        <button id="joinBtn" class="ghost" disabled>⤳ Join with previous result</button>
+        <button id="showPlanBtn" class="ghost">Show plan</button>
+        <button id="showTracesBtn" class="ghost">Open /traces</button>
+      </div>
+
+      <pre class="plan-display hidden" id="planDisplay"></pre>
+    </section>
+
+    <section class="receipt-modal hidden" id="receiptModal" role="dialog" aria-labelledby="receiptModalTitle">
+      <div class="receipt-modal-card">
+        <div class="receipt-modal-head">
+          <h3 id="receiptModalTitle">⌖ Receipt</h3>
+          <button class="close" id="receiptCloseBtn" aria-label="Close receipt modal">×</button>
+        </div>
+        <div class="receipt-modal-body" id="receiptModalBody">…</div>
+        <div class="receipt-modal-actions">
+          <button class="primary" id="rerunReceiptBtn">▶ Re-run receipt</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="page-footer">
+    <span>⌖ Sextant · built for the Web Data Agent Hackathon · github.com/prathik-anand/sextant</span>
+  </footer>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

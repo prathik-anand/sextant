@@ -1,0 +1,51 @@
+{
+  "id": "q5_drift",
+  "label": "Drift catch — pricing for Lambda Labs A100 (40GB SXM), us-east, verified now.",
+  "discover": {
+    "urls": ["https://lambdalabs.com/service/gpu-cloud"],
+    "notes": {
+      "https://lambdalabs.com/service/gpu-cloud": "Single provider, single SKU — focuses the demo on receipt drift."
+    }
+  },
+  "access_pages": [
+    {
+      "url": "https://lambdalabs.com/service/gpu-cloud",
+      "rendered_with": "headless",
+      "html_excerpt": "<div class='sku'>A100 (40GB SXM)</div><div class='hourly-rate'>$1.10/hr</div><div class='region'>us-east</div><div class='last-updated'>2026-05-08T07:00:00Z</div>",
+      "html_excerpt_drifted": "<div class='sku'>A100 (40GB SXM)</div><div class='hourly-rate'>$1.18/hr</div><div class='region'>us-east</div><div class='last-updated'>2026-05-08T20:35:00Z</div><div class='note'>Spot pricing adjusted +7% during peak demand window.</div>"
+    }
+  ],
+  "interact_pages": [],
+  "rows": [
+    {
+      "provider": "lambdalabs",
+      "sku": "A100 40GB SXM",
+      "hourly_usd": 1.10,
+      "region": "us-east",
+      "verified_at": "2026-05-08T07:00:00Z",
+      "__quoted_spans__": {
+        "provider": "lambdalabs",
+        "sku": "A100 (40GB SXM)",
+        "hourly_usd": "$1.10/hr",
+        "region": "us-east",
+        "verified_at": "2026-05-08T07:00:00Z"
+      }
+    }
+  ],
+  "rows_drifted": [
+    {
+      "provider": "lambdalabs",
+      "sku": "A100 40GB SXM",
+      "hourly_usd": 1.18,
+      "region": "us-east",
+      "verified_at": "2026-05-08T20:35:00Z",
+      "__quoted_spans__": {
+        "provider": "lambdalabs",
+        "sku": "A100 (40GB SXM)",
+        "hourly_usd": "$1.18/hr",
+        "region": "us-east",
+        "verified_at": "2026-05-08T20:35:00Z"
+      }
+    }
+  ]
+}

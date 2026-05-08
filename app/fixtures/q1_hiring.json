@@ -1,0 +1,131 @@
+{
+  "id": "q1_hiring",
+  "label": "YC W26 companies hiring backend engineers (last 7 days), with founder Twitter handle.",
+  "discover": {
+    "urls": [
+      "https://www.ycombinator.com/companies?batch=W26"
+    ],
+    "notes": {
+      "https://www.ycombinator.com/companies?batch=W26": "Canonical YC W26 directory. Discovered from 'YC W26' keyword expansion."
+    }
+  },
+  "access_pages": [
+    {
+      "url": "https://www.ycombinator.com/companies?batch=W26",
+      "rendered_with": "headless",
+      "html_excerpt": "<h1>YC W26 Batch (62 companies)</h1>...<a href='/companies/aequora'>Aequora</a><a href='/companies/lattic'>Lattic</a><a href='/companies/foldedge'>FoldEdge</a><a href='/companies/nimbusql'>NimbusQL</a><a href='/companies/orbital'>Orbital</a><a href='/companies/halftrace'>Halftrace</a>",
+      "notes": ["JS-driven directory; rendered via headless browser."]
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/aequora/jobs",
+      "rendered_with": "headless",
+      "html_excerpt": "<h2>Backend Engineer (Founding)</h2><p>Posted 3 days ago.</p><a href='https://www.ycombinator.com/companies/aequora/jobs/aZ8pK'>Apply</a><p>Founder: Mira Suresh. <a href='https://twitter.com/mirasuresh'>@mirasuresh</a></p>",
+      "notes": ["Filter applied: backend, last 7 days."]
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/lattic/jobs",
+      "rendered_with": "headless",
+      "html_excerpt": "<h2>Senior Backend Engineer</h2><p>Posted 1 day ago.</p><a href='https://www.ycombinator.com/companies/lattic/jobs/Lx0pM'>Apply</a><p>Founder: Carlos Almendariz. <a href='https://twitter.com/carl_almend'>@carl_almend</a></p>"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/foldedge/jobs",
+      "rendered_with": "headless",
+      "html_excerpt": "<h2>Distributed Systems Engineer</h2><p>Posted 5 days ago.</p><a href='https://www.ycombinator.com/companies/foldedge/jobs/Fz3qY'>Apply</a><p>Founder: Anika Rao. <a href='https://twitter.com/anikarao_'>@anikarao_</a></p>"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/nimbusql/jobs",
+      "rendered_with": "headless",
+      "html_excerpt": "<h2>Backend Engineer (Postgres)</h2><p>Posted 2 days ago.</p><a href='https://www.ycombinator.com/companies/nimbusql/jobs/Nm2rT'>Apply</a><p>Founder: Joon-ho Park. <a href='https://twitter.com/joonpark_dev'>@joonpark_dev</a></p>"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/halftrace/jobs",
+      "rendered_with": "headless",
+      "html_excerpt": "<h2>Backend Engineer</h2><p>Posted 6 days ago.</p><a href='https://www.ycombinator.com/companies/halftrace/jobs/Ht5sV'>Apply</a><p>Founder: Tomás Reyes. <a href='https://twitter.com/tomas_reyes'>@tomas_reyes</a></p>"
+    }
+  ],
+  "interact_pages": [
+    {
+      "url": "https://twitter.com/mirasuresh",
+      "rendered_with": "headless",
+      "html_excerpt": "<title>Mira Suresh (@mirasuresh) on X</title><div>Founder, Aequora (YC W26). 11.2K followers</div>",
+      "notes": ["Resolved founder handle."]
+    },
+    {
+      "url": "https://twitter.com/carl_almend",
+      "rendered_with": "headless",
+      "html_excerpt": "<title>Carlos Almendariz (@carl_almend) on X</title><div>Founder, Lattic (YC W26).</div>"
+    }
+  ],
+  "rows": [
+    {
+      "company": "Aequora",
+      "role": "Backend Engineer (Founding)",
+      "posted_at": "2026-05-05",
+      "listing_url": "https://www.ycombinator.com/companies/aequora/jobs/aZ8pK",
+      "founder_handle": "@mirasuresh",
+      "__quoted_spans__": {
+        "company": "Aequora",
+        "role": "Backend Engineer (Founding)",
+        "posted_at": "Posted 3 days ago.",
+        "listing_url": "https://www.ycombinator.com/companies/aequora/jobs/aZ8pK",
+        "founder_handle": "@mirasuresh"
+      }
+    },
+    {
+      "company": "Lattic",
+      "role": "Senior Backend Engineer",
+      "posted_at": "2026-05-07",
+      "listing_url": "https://www.ycombinator.com/companies/lattic/jobs/Lx0pM",
+      "founder_handle": "@carl_almend",
+      "__quoted_spans__": {
+        "company": "Lattic",
+        "role": "Senior Backend Engineer",
+        "posted_at": "Posted 1 day ago.",
+        "listing_url": "https://www.ycombinator.com/companies/lattic/jobs/Lx0pM",
+        "founder_handle": "@carl_almend"
+      }
+    },
+    {
+      "company": "FoldEdge",
+      "role": "Distributed Systems Engineer",
+      "posted_at": "2026-05-03",
+      "listing_url": "https://www.ycombinator.com/companies/foldedge/jobs/Fz3qY",
+      "founder_handle": "@anikarao_",
+      "__quoted_spans__": {
+        "company": "FoldEdge",
+        "role": "Distributed Systems Engineer",
+        "posted_at": "Posted 5 days ago.",
+        "listing_url": "https://www.ycombinator.com/companies/foldedge/jobs/Fz3qY",
+        "founder_handle": "@anikarao_"
+      }
+    },
+    {
+      "company": "NimbusQL",
+      "role": "Backend Engineer (Postgres)",
+      "posted_at": "2026-05-06",
+      "listing_url": "https://www.ycombinator.com/companies/nimbusql/jobs/Nm2rT",
+      "founder_handle": "@joonpark_dev",
+      "__quoted_spans__": {
+        "company": "NimbusQL",
+        "role": "Backend Engineer (Postgres)",
+        "posted_at": "Posted 2 days ago.",
+        "listing_url": "https://www.ycombinator.com/companies/nimbusql/jobs/Nm2rT",
+        "founder_handle": "@joonpark_dev"
+      }
+    },
+    {
+      "company": "Halftrace",
+      "role": "Backend Engineer",
+      "posted_at": "2026-05-02",
+      "listing_url": "https://www.ycombinator.com/companies/halftrace/jobs/Ht5sV",
+      "founder_handle": "@tomas_reyes",
+      "__quoted_spans__": {
+        "company": "Halftrace",
+        "role": "Backend Engineer",
+        "posted_at": "Posted 6 days ago.",
+        "listing_url": "https://www.ycombinator.com/companies/halftrace/jobs/Ht5sV",
+        "founder_handle": "@tomas_reyes"
+      }
+    }
+  ]
+}
